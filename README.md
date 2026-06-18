@@ -68,32 +68,6 @@ The repository includes all necessary code to reproduce this physics-guided deno
 
 ---
 
-## 📂 Repository Structure
-
-```text
-├── denoisers/
-│   ├── drunet.py
-│   ├── dncnn.py
-│   ├── scunet.py
-│   ├── dscp.py
-│   ├── gsdrunet.py
-│   ├── restormer.py
-│   └── swinir.py
-│
-├── model_observer/
-│   └── model_observer.py
-│
-├── notebooks/
-│   ├── noise_insertion.ipynb
-│   ├── metrics_and_statistics.ipynb
-│   ├── model_observer_results.ipynb
-│   └── ...
-│
-└── README.md
-```
-
----
-
 ## 📊 Jupyter Notebooks
 
 The repository also contains several **Jupyter notebooks (`.ipynb`)** dedicated to:
